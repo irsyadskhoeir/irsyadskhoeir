@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="Animated tagline: Inquire. Articulate. Empower.">
+  <defs>
+    <linearGradient id="barBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1322"/>
+      <stop offset="50%" stop-color="#0f2430"/>
+      <stop offset="100%" stop-color="#0b1322"/>
+    </linearGradient>
+    <clipPath id="textClip">
+      <rect x="64" y="6" width="730" height="44"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14.5px;
+      font-weight: 500;
+      fill: #e2e8f0;
+      opacity: 0;
+    }
+    .accent {
+      fill: #5eead4;
+      font-weight: 600;
+    }
+
+    @keyframes slide1 {
+      0% { opacity: 0; transform: translateY(14px); }
+      4%, 21% { opacity: 1; transform: translateY(0px); }
+      25%, 100% { opacity: 0; transform: translateY(-14px); }
+    }
+    @keyframes slide2 {
+      0%, 25% { opacity: 0; transform: translateY(14px); }
+      29%, 46% { opacity: 1; transform: translateY(0px); }
+      50%, 100% { opacity: 0; transform: translateY(-14px); }
+    }
+    @keyframes slide3 {
+      0%, 50% { opacity: 0; transform: translateY(14px); }
+      54%, 71% { opacity: 1; transform: translateY(0px); }
+      75%, 100% { opacity: 0; transform: translateY(-14px); }
+    }
+    @keyframes slide4 {
+      0%, 75% { opacity: 0; transform: translateY(14px); }
+      79%, 96% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; transform: translateY(-14px); }
+    }
+
+    @keyframes dot1 { 0%, 24% { fill: #5eead4; } 25%, 100% { fill: #334155; } }
+    @keyframes dot2 { 0%, 24% { fill: #334155; } 25%, 49% { fill: #5eead4; } 50%, 100% { fill: #334155; } }
+    @keyframes dot3 { 0%, 49% { fill: #334155; } 50%, 74% { fill: #5eead4; } 75%, 100% { fill: #334155; } }
+    @keyframes dot4 { 0%, 74% { fill: #334155; } 75%, 100% { fill: #5eead4; } }
+
+    @keyframes spinIcon {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .s1 { animation: slide1 16s ease-in-out infinite; }
+    .s2 { animation: slide2 16s ease-in-out infinite; }
+    .s3 { animation: slide3 16s ease-in-out infinite; }
+    .s4 { animation: slide4 16s ease-in-out infinite; }
+
+    .d1 { animation: dot1 16s linear infinite; }
+    .d2 { animation: dot2 16s linear infinite; }
+    .d3 { animation: dot3 16s linear infinite; }
+    .d4 { animation: dot4 16s linear infinite; }
+
+    .icon-spin {
+      transform-origin: 32px 28px;
+      animation: spinIcon 14s linear infinite;
+    }
+  </style>
+
+  <!-- Pill Container -->
+  <rect x="0.5" y="0.5" width="899" height="55" rx="12" fill="url(#barBg)" stroke="#2dd4bf" stroke-opacity="0.24"/>
+
+  <!-- Left Rotating Diamond Icon -->
+  <g class="icon-spin">
+    <rect x="26" y="22" width="12" height="12" rx="2" fill="none" stroke="#5eead4" stroke-width="1.5"/>
+    <rect x="26" y="22" width="12" height="12" rx="2" fill="none" stroke="#e2b76b" stroke-width="1.2" transform="rotate(45 32 28)"/>
+  </g>
+  <line x1="52" y1="16" x2="52" y2="40" stroke="#2dd4bf" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- Animated Cycling Lines -->
+  <g clip-path="url(#textClip)">
+    <text x="68" y="33" class="line s1"><tspan class="accent">Inquire.</tspan> Articulate. <tspan class="accent">Empower.</tspan></text>
+    <text x="68" y="33" class="line s2">Curriculum Lead &amp; Sociology Teacher · <tspan class="accent">MA Insan Cendekia Nusantara</tspan></text>
+    <text x="68" y="33" class="line s3">Adjunct Lecturer · <tspan class="accent">Islamic Communication &amp; Broadcasting</tspan></text>
+    <text x="68" y="33" class="line s4">Founder of <tspan class="accent">Irsyads</tspan> — Building Digital Tools for Schools &amp; Madrasahs</text>
+  </g>
+
+  <!-- Right Progress Indicator Dots -->
+  <circle class="d1" cx="826" cy="28" r="3.2" fill="#5eead4"/>
+  <circle class="d2" cx="840" cy="28" r="3.2" fill="#334155"/>
+  <circle class="d3" cx="854" cy="28" r="3.2" fill="#334155"/>
+  <circle class="d4" cx="868" cy="28" r="3.2" fill="#334155"/>
+</svg>
