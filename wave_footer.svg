@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="Liquid wave animated footer — Inquire. Articulate. Empower.">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1930"/>
+      <stop offset="50%" stop-color="#1b3560"/>
+      <stop offset="100%" stop-color="#0d1930"/>
+    </linearGradient>
+
+    <radialGradient id="fGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0d1930" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="fw1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d95c6" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6d95c6" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <linearGradient id="fw2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#456a9a" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#7aa2d4" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#456a9a" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="fw3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#172c52" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#2b4f82" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#172c52" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <clipPath id="fClip">
+      <rect width="900" height="120" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .ftext {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 2.2px;
+      fill: #f1f5f9;
+    }
+    .fsub {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      fill: #bae6fd;
+      letter-spacing: 0.6px;
+    }
+
+    @keyframes flowL {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-900px); }
+    }
+    @keyframes flowR {
+      from { transform: translateX(-900px); }
+      to { transform: translateX(0px); }
+    }
+    @keyframes glowDrift {
+      0%, 100% { transform: translateX(-120px); }
+      50% { transform: translateX(120px); }
+    }
+
+    .w-a { animation: flowL 10s linear infinite; }
+    .w-b { animation: flowR 14s linear infinite; }
+    .w-c { animation: flowL 19s linear infinite; }
+    .gd { animation: glowDrift 12s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect width="900" height="120" fill="url(#fBg)"/>
+    <circle class="gd" cx="450" cy="45" r="180" fill="url(#fGlow)"/>
+
+    <!-- 3 Seamless Flowing Liquid Waves -->
+    <path class="w-c" fill="url(#fw1)"
+      d="M 0 58 Q 225 28, 450 58 T 900 58 Q 1125 28, 1350 58 T 1800 58 L 1800 125 L 0 125 Z"/>
+    <path class="w-b" fill="url(#fw2)"
+      d="M 0 72 Q 225 46, 450 72 T 900 72 Q 1125 46, 1350 72 T 1800 72 L 1800 125 L 0 125 Z"/>
+    <path class="w-a" fill="url(#fw3)"
+      d="M 0 88 Q 225 68, 450 88 T 900 88 Q 1125 68, 1350 88 T 1800 88 L 1800 125 L 0 125 Z"/>
+
+    <!-- Centered Motto -->
+    <text x="450" y="54" text-anchor="middle" class="ftext">INQUIRE  ·  ARTICULATE  ·  EMPOWER</text>
+    <text x="450" y="76" text-anchor="middle" class="fsub">irsyadskhoeir  ·  irsyads.com</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="119" rx="13.5" fill="none" stroke="#93c5fd" stroke-opacity="0.28"/>
+</svg>
