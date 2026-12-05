@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Muhammad Irsyad Sirojul Khoeir — Steel Blue Liquid Wave Banner">
+  <defs>
+    <!-- Deep Navy to Steel Blue base matching suit & tie -->
+    <linearGradient id="baseBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1930"/>
+      <stop offset="50%" stop-color="#19335c"/>
+      <stop offset="100%" stop-color="#2c5385"/>
+    </linearGradient>
+
+    <!-- Liquid flowing aurora blobs -->
+    <radialGradient id="blobSteel" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6d95c6" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#456a9a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d1930" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="blobIce" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#60a5fa" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0d1930" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="blobIvory" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f1efe7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d1930" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Translucent liquid wave gradients -->
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5a82b4" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#5a82b4" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b669c" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#6d95c6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#3b669c" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#15284a" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#284778" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#15284a" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="accentShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d95c6" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#f1efe7" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="starStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#f1efe7"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect width="900" height="240" rx="16"/>
+    </clipPath>
+
+    <clipPath id="lineClip">
+      <rect x="48" y="152" width="420" height="2.2" rx="1"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      fill: #f8fafc;
+      letter-spacing: -0.4px;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 400;
+      font-size: 14.5px;
+      fill: #dbeafe;
+    }
+    .cred {
+      fill: #f1efe7;
+      font-weight: 600;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      fill: #bae6fd;
+    }
+    .pill-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      fill: #f1f5f9;
+    }
+
+    /* Seamless liquid wave motion */
+    @keyframes waveLeft {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-900px); }
+    }
+    @keyframes waveRight {
+      from { transform: translateX(-900px); }
+      to { transform: translateX(0px); }
+    }
+
+    /* Flowing liquid color blobs */
+    @keyframes driftA {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      33% { transform: translate(90px, -25px) scale(1.12); }
+      66% { transform: translate(-50px, 20px) scale(0.95); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-110px, 30px) scale(1.16); }
+    }
+    @keyframes driftC {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(70px, -30px) scale(1.1); }
+    }
+
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-160px); }
+      100% { transform: translateX(460px); }
+    }
+
+    .w1 { animation: waveLeft 11s linear infinite; }
+    .w2 { animation: waveRight 15s linear infinite; }
+    .w3 { animation: waveLeft 20s linear infinite; }
+
+    .b1 { animation: driftA 14s ease-in-out infinite; }
+    .b2 { animation: driftB 17s ease-in-out infinite; }
+    .b3 { animation: driftC 12s ease-in-out infinite; }
+
+    .ring-outer {
+      transform-origin: 760px 112px;
+      animation: spinCW 32s linear infinite;
+    }
+    .ring-inner {
+      transform-origin: 760px 112px;
+      animation: spinCCW 22s linear infinite;
+    }
+    .star-group {
+      transform-origin: 760px 112px;
+      animation: floatY 5s ease-in-out infinite;
+    }
+    .live-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+    .sweep { animation: shimmerSweep 3.6s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Gradient -->
+    <rect width="900" height="240" fill="url(#baseBg)"/>
+
+    <!-- Flowing Liquid Color Blobs -->
+    <circle class="b1" cx="240" cy="70" r="210" fill="url(#blobSteel)"/>
+    <circle class="b2" cx="730" cy="100" r="195" fill="url(#blobIce)"/>
+    <circle class="b3" cx="500" cy="210" r="170" fill="url(#blobIvory)"/>
+
+    <!-- Layer 1: Back Liquid Wave -->
+    <path class="w3" fill="url(#waveGrad1)"
+      d="M 0 176 Q 225 140, 450 176 T 900 176 Q 1125 140, 1350 176 T 1800 176 L 1800 245 L 0 245 Z"/>
+
+    <!-- Layer 2: Mid Liquid Wave (reverse flow) -->
+    <path class="w2" fill="url(#waveGrad2)"
+      d="M 0 192 Q 225 162, 450 192 T 900 192 Q 1125 162, 1350 192 T 1800 192 L 1800 245 L 0 245 Z"/>
+
+    <!-- Layer 3: Front Deep Navy Wave -->
+    <path class="w1" fill="url(#waveGrad3)"
+      d="M 0 208 Q 225 186, 450 208 T 900 208 Q 1125 186, 1350 208 T 1800 208 L 1800 245 L 0 245 Z"/>
+
+    <!-- Left Content -->
+    <rect x="48" y="32" width="246" height="26" rx="13" fill="#102242" fill-opacity="0.75" stroke="#93c5fd" stroke-opacity="0.4" stroke-width="1"/>
+    <circle class="live-dot" cx="64" cy="45" r="4" fill="#7dd3fc"/>
+    <text x="77" y="49" class="mono">@irsyadskhoeir · INDONESIA</text>
+
+    <text x="48" y="102" class="title">Muhammad Irsyad S. Khoeir</text>
+
+    <text x="48" y="132" class="subtitle">
+      <tspan class="cred">S.Sos., M.Sos., C.PS.</tspan>
+      <tspan>  ·  Educator &amp; Communication Researcher</tspan>
+    </text>
+
+    <!-- Animated Shimmer Accent Line -->
+    <rect x="48" y="152" width="420" height="2.2" rx="1" fill="#3b5e8c" fill-opacity="0.5"/>
+    <g clip-path="url(#lineClip)">
+      <rect class="sweep" x="48" y="152" width="150" height="2.2" fill="url(#accentShimmer)"/>
+    </g>
+
+    <!-- Role Pills -->
+    <g transform="translate(48, 172)">
+      <rect x="0" y="0" width="144" height="30" rx="8" fill="#13294d" fill-opacity="0.78" stroke="#93c5fd" stroke-opacity="0.38"/>
+      <text x="72" y="19" text-anchor="middle" class="pill-text">Founder of Irsyads</text>
+
+      <rect x="156" y="0" width="166" height="30" rx="8" fill="#13294d" fill-opacity="0.78" stroke="#bae6fd" stroke-opacity="0.35"/>
+      <text x="239" y="19" text-anchor="middle" class="pill-text">Sociology &amp; Curriculum</text>
+
+      <rect x="334" y="0" width="160" height="30" rx="8" fill="#1b3154" fill-opacity="0.78" stroke="#f1efe7" stroke-opacity="0.4"/>
+      <text x="414" y="19" text-anchor="middle" class="pill-text">EdTech for Madrasahs</text>
+    </g>
+
+    <!-- Right Animated Geometric Emblem -->
+    <g class="ring-outer">
+      <circle cx="760" cy="112" r="76" fill="none" stroke="#93c5fd" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="6 8"/>
+      <circle cx="760" cy="36" r="3.5" fill="#bae6fd"/>
+      <circle cx="836" cy="112" r="2.8" fill="#f1efe7"/>
+      <circle cx="684" cy="112" r="2.4" fill="#60a5fa"/>
+    </g>
+
+    <g class="ring-inner">
+      <circle cx="760" cy="112" r="54" fill="none" stroke="#f1efe7" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="16 10"/>
+      <circle cx="760" cy="166" r="3" fill="#f1efe7"/>
+    </g>
+
+    <g class="star-group">
+      <rect x="738" y="90" width="44" height="44" rx="6" fill="#102242" fill-opacity="0.65" stroke="url(#starStroke)" stroke-width="1.8"/>
+      <rect x="738" y="90" width="44" height="44" rx="6" fill="#102242" fill-opacity="0.4" stroke="url(#starStroke)" stroke-width="1.8" transform="rotate(45 760 112)"/>
+      <circle cx="760" cy="112" r="9" fill="none" stroke="#bae6fd" stroke-width="1.5"/>
+      <circle cx="760" cy="112" r="3.2" fill="#f1efe7"/>
+    </g>
+  </g>
+
+  <!-- Crisp Border -->
+  <rect x="0.5" y="0.5" width="899" height="239" rx="15.5" fill="none" stroke="#93c5fd" stroke-opacity="0.28"/>
+</svg>
