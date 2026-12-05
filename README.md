@@ -1,6 +1,10 @@
-[./hero-banner.svg]
+<p align="center">
+  <img src="./hero_banner.svg" alt="Muhammad Irsyad Sirojul Khoeir" width="100%">
+</p>
 
-[./tagline.svg]
+<p align="center">
+  <img src="./tagline.svg" alt="Inquire. Articulate. Empower." width="100%">
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=irsyadskhoeir&style=flat-square&color=168378&label=PROFILE+VIEWS" alt="Profile views">
@@ -40,6 +44,10 @@ Hi, I'm **Muhammad Irsyad Sirojul Khoeir, S.Sos., M.Sos., C.PS.** — an educato
 > **Fresh workspace, new chapter.** Upcoming open-source tools, experiments, and research notes will live here soon.
 
 ### Connect
+
+<p align="center">
+  <img src="./wave_footer.svg" alt="Inquire · Articulate · Empower" width="100%">
+</p>
 
 <p align="center">
   <a href="mailto:hello@irsyads.com"><img src="https://img.shields.io/badge/Email-hello%40irsyads.com-168378?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
